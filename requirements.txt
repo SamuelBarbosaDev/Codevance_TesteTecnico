@@ -35,7 +35,7 @@ Deprecated==1.2.13
 dill==0.3.5.1
 distlib==0.3.6
 Django==3.2.16
-django-allauth==0.51.0
+django-allauth==65.13.0
 django-celery-beat==2.3.0
 django-cors-headers==3.13.0
 django-coverage-plugin==2.0.3
